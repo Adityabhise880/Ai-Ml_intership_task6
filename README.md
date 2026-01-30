@@ -1,1 +1,3 @@
-# Ai-Ml_intership_task6
+Task 6 Completed.
+MAE: [Insert Number]
+RMSE: [Insert Number]
